@@ -1,87 +1,41 @@
-📝 #Recrute – Job & Internship Portal
+# Site de Recrutement
 
-#Recrute is a web platform for job and internship recruitment, inspired by ReKrute
-.
-It allows companies to post offers and candidates to apply, with profile management and application tracking.
+Un site web de recrutement permettant aux entreprises de publier des offres d'emploi et aux candidats de postuler.
 
-⚡ Features
-For Companies
+## Fonctionnalités
 
-Add, edit, and delete job offers
+### Espace Recruteur
+- Inscription et connexion
+- Gestion des offres d'emploi (ajout, modification, suppression)
+- Liste des offres publiées
 
-Categorize jobs by sector
+### Espace Candidat
+- Inscription détaillée avec profil complet
+- Connexion
+- Consultation des offres
+- Candidature aux offres
+- Suivi des candidatures
 
-View applications submitted by candidates
+## Installation
 
-For Candidates
+1. Cloner le repository
+2. Configurer la base de données dans `config.php`
+3. Importer le fichier `database.sql` dans votre base de données MySQL
+4. Configurer votre serveur web (Apache/Nginx) pour pointer vers le dossier du projet
 
-Sign up and create a complete profile
+## Structure de la base de données
 
-Browse job and internship offers
+- users : Table principale des utilisateurs
+- recruiters : Informations spécifiques aux recruteurs
+- candidates : Profils des candidats
+- jobs : Offres d'emploi
+- applications : Candidatures
+- categories : Catégories d'emploi
+- companies : Informations sur les entreprises
 
-Apply to offers only if profile is complete
+## Technologies utilisées
 
-Admin / System
-
-Database integration with MySQL
-
-User authentication and session management
-
-Role-based access (candidate vs recruiter)
-
-🛠 Installation
-
-Requirements:
-
-PHP 8+
-
-MySQL / MariaDB
-
-Apache / Nginx (or XAMPP/WAMP for local development)
-
-Steps:
-
-# Clone the repository
-git clone <your-repo-link>
-cd recrute
-
-# Set up the database
-# Create a MySQL database and import the SQL schema (ex: recrute.sql)
-
-# Configure database connection
-# Edit config.php or .env file with DB_HOST, DB_USER, DB_PASSWORD, DB_NAME
-
-# Run the project in your local server
-# For XAMPP/WAMP: move project to htdocs and access via http://localhost/recrute
-
-⚙ Configuration
-
-Database credentials: host, username, password, database name
-
-Default admin user (optional)
-
-Job categories and companies can be pre-filled in the database
-
-📌 Usage
-
-Candidates:
-
-Register → Complete profile → Apply to jobs
-
-Companies:
-
-Register → Add job offers → Manage applications
-
-🔧 Roadmap
-
-Add resume upload for candidates
-
-Add search & filter for job offers
-
-Improve UI/UX for mobile devices
-
-Add dashboard analytics for recruiters
-
-❤️ Credits
-
-Developed by Himiko. Inspired by ReKrute. Open-source for learning purposes.
+- Frontend : HTML5, CSS3, Bootstrap
+- Backend : PHP
+- Base de données : MySQL
+- Sécurité : Validation de formulaire, hachage des mots de passe, sessions sécurisées 
